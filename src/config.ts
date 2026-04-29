@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "Marcos Dos Santos",
-  title: "Junior Network Administrator",
+  title: "Junior Network Engineer",
   description: "Portfolio website of Marcos Dos Santos",
-  accentColor: "#1d4ed8",
+  accentColor: "#8336ff",
   social: {
     email: "mdos2it@outlook.com",
     linkedin: "https://linkedin.com/in/marcos-dos-santos-1918a53a8/",
@@ -10,32 +10,32 @@ export const siteConfig = {
     github: "https://github.com/mdosit",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "I'm an aspiring Network Engineer interested in developing my skills in all aspects of Networking with a goal to discover further specialization. I also excel at interacting with end-users.",
+  skills: ["Javascript", "Python", "Java", "Windows", "Linux", "Home Lab", "Virtualization", "Wireshark"],
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "Active Directory Virtual Environment",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Maintained a Homelab of several virtual machines with varying permissions using Active Directory",
+      //link: "https://aidevroundup.com/?ref=devportfolio",
+      skills: ["Active Directory", "Virtual Machines", "Windows"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "Metasploitable2 Penetration Testing",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Practiced vulnerability analysis and exploitation on a Metasploitable2 Virtual Machine using an attacking Kali Linux Virtual Machine",
+      //link: "https://fullstackextensions.com/?ref=devportfolio",
+      skills: ["Linux", "Virtual Machines", "Exploitation"],
     },
     {
-      name: "ExtensionKit",
+      name: "Full-Stack Java Web Application",
       description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Created an application to interface with MYSQL utilizing Java Servlets and deployed on a Tomcat container",
+      //link: "https://extensionkit.io/?ref=devportfolio",
+      skills: ["Java", "HTML", "CSS", "MYSQL", "Jakarta"],
     },
   ],
-  experience: [
+  /*experience: [
     {
       company: "Tech Company",
       title: "Senior Software Engineer",
@@ -66,7 +66,7 @@ export const siteConfig = {
         "Introduced modern JavaScript frameworks to legacy codebases",
       ],
     },
-  ],
+  ],*/
   education: [
     {
       school: "University of Central Florida",
